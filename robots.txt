@@ -1,0 +1,16 @@
+# robots.txt - Boyacá | Comida venezolana en Palermo
+User-agent: *
+Allow: /
+
+# Bots de buscadores principales
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Mapa del sitio (reemplazá TU-DOMINIO.com por el dominio real)
+Sitemap: https://TU-DOMINIO.com/sitemap.xml
